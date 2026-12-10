@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/1d8f1958-d067-4731-b66f-e66b3f012979
+
+
+
 # Hi, I'm Emmad Safdar
 
 Founder & Owner of **KRYV-NEXUS Technologies**
