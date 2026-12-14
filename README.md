@@ -75,7 +75,7 @@ WireGuard VPN · VPN & Networking · Privacy Research · DNS & Fingerprinting ·
 
 ## GitHub Stats
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=emmadleo9&theme=github_dark) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=emmadleo9&layout=compact&theme=dark&title_color=00FFFF&text_color=FF0000&bg_color=0D1117)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=emmadleo9&theme=github_dark)
 
 ## Connect With Me
 
