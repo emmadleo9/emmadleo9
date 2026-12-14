@@ -89,6 +89,8 @@ WireGuard VPN · VPN & Networking · Privacy Research · DNS & Fingerprinting ·
 
 🐙 - [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emmadleo9)
 
+📧 - [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmadsafdar79@gmail.com)
+
 ---
 
 Founder by work. Builder by nature.  
