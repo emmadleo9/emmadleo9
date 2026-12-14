@@ -85,11 +85,7 @@ WireGuard VPN · VPN & Networking · Privacy Research · DNS & Fingerprinting ·
 
 ## Connect With Me
 
-🌐 **Portfolio:** https://emmadleo9.github.io
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://emmadleo9.github.io)
-
-🐙 **GitHub:** https://github.com/emmadleo9
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emmadleo9)
 
