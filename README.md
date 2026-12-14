@@ -20,7 +20,7 @@ Ethical Hacking & Red Team Learner | TryHackMe
 - **Kryvnara OS** - Privacy-focused operating system concept (TypeScript, Rust, Python)
 - **Orion** - Web project (TypeScript, JavaScript, HTML)
 - **Orion-the-Warrior** - Local AI assistant powered by Ollama / Qwen2.5-Coder, with NEX N2.5 brain concept, Tailscale access, and OpenWA WhatsApp integration
-- **HELIOS** - Project under development
+- **Kryvcord** - Project (Rust, PowerShell)
 - **emmadleo9.github.io** - Personal portfolio site (HTML)
 - **Privacy Network Research** - Why a VPN alone is not enough: DNS leaks, fingerprinting, MAC vs IMEI
 
