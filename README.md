@@ -18,7 +18,7 @@ Ethical Hacking & Red Team Learner | TryHackMe
 
 - **Kryvnox-VPN** - Experimental Flutter VPN client built around manual WireGuard setup, with sing-box three-hop research for ARMv7 / ARM64
 - **Kryvnara OS** - Privacy-focused operating system concept (TypeScript, Rust, Python)
-- **Kryvcord** - Custom Discord client mod built on Vencord, tailored for Discord Phoenix with extra features, tweaks, and privacy-focused enhancements
+- **Kryvcord** - Custom Discord client mod built on Vencord, tailored for Discord Phoenix. Includes custom plugins, theme tweaks, privacy hardening, and quality-of-life patches for a smoother, more personal Discord experience (Rust, PowerShell, TypeScript)
 - **emmadleo9.github.io** - Personal portfolio site (HTML)
 - **Privacy Network Research** - Why a VPN alone is not enough: DNS leaks, fingerprinting, MAC vs IMEI
 
