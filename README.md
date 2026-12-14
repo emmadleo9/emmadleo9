@@ -77,8 +77,6 @@ WireGuard VPN · VPN & Networking · Privacy Research · DNS & Fingerprinting ·
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=emmadleo9&theme=github_dark)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=emmadleo9&theme=github-compact&area=true&hide_border=true)
-
 ## Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://emmadleo9.github.io) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emmadleo9) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmadsafdar79@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cinder.walker)
