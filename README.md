@@ -73,6 +73,12 @@ WireGuard VPN · VPN & Networking · Privacy Research · DNS & Fingerprinting ·
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
+## GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=emmadleo9&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=emmadleo9&layout=compact&theme=dark)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=emmadleo9&theme=github-compact)
+
 ## Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://emmadleo9.github.io) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emmadleo9) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emmadsafdar79@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cinder.walker)
