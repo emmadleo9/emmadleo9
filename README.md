@@ -18,9 +18,7 @@ Ethical Hacking & Red Team Learner | TryHackMe
 
 - **Kryvnox-VPN** - Experimental Flutter VPN client built around manual WireGuard setup, with sing-box three-hop research for ARMv7 / ARM64
 - **Kryvnara OS** - Privacy-focused operating system concept (TypeScript, Rust, Python)
-- **Orion** - Web project (TypeScript, JavaScript, HTML)
-- **Orion-the-Warrior** - Local AI assistant powered by Ollama / Qwen2.5-Coder, with NEX N2.5 brain concept, Tailscale access, and OpenWA WhatsApp integration
-- **Kryvcord** - Project (Rust, PowerShell)
+- **Kryvcord** - Custom Discord client mod built on Vencord, tailored for Discord Phoenix with extra features, tweaks, and privacy-focused enhancements
 - **emmadleo9.github.io** - Personal portfolio site (HTML)
 - **Privacy Network Research** - Why a VPN alone is not enough: DNS leaks, fingerprinting, MAC vs IMEI
 
@@ -29,7 +27,7 @@ Ethical Hacking & Red Team Learner | TryHackMe
 - Building Kryvnox-VPN and testing WireGuard configurations
 - Researching privacy beyond VPNs: DNS, fingerprinting, and device identifiers
 - Learning ethical hacking and red team fundamentals through TryHackMe and hands-on labs, to understand attacks so I can build better privacy tools
-- Developing Orion-the-Warrior local AI assistant with Ollama and OpenWA integration
+- Developing Kryvcord, a Vencord-based Discord mod for Discord Phoenix
 - Exploring Kryvnara OS concepts and architecture
 - Improving my portfolio and GitHub presence so "Emmad Safdar" is easy to find
 
